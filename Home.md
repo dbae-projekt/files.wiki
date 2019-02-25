@@ -1,6 +1,6 @@
-Welcome to the files wiki! <br>
+Quellen <br>
 http://www.mrknowing.com/2014/01/11/html-tabmenue-erstellen/ <br>
-https://www.w3schools.com/howto/howto_js_tabs.asp
+https://www.w3schools.com/howto/howto_js_tabs.asp <br>
 
 
 
