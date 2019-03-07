@@ -10,3 +10,6 @@ Teil 2 https://jaxenter.de/mysql-und-java-jdbc-einrichten-8180 <br>
 Teil 3 https://jaxenter.de/mysql-und-java-datenabfrage-8123 <br>
 Nur mal so als Beispiel <br>
 google.com
+
+Punkt 2.6.5
+https://o7planning.org/de/11259/lesen-und-schreiben-von-excel-dateien-in-java-mit-apache-poi
